@@ -1,6 +1,6 @@
 {
  "source": "Dribbli",
- "updatedAt": "2026-11-30T11:10:33+00:00",
+ "updatedAt": "2026-12-01T12:08:27+00:00",
  "categories": {
   "3754": {
    "division": "premier",
@@ -25,19 +25,6 @@
      "ap": null
     },
     {
-     "id": "41022",
-     "round": 1,
-     "date": "2026-10-24",
-     "time": "09:00",
-     "venue": "La estación, La Romana",
-     "home": "24014",
-     "away": "24607",
-     "hs": 5,
-     "as": 0,
-     "hp": null,
-     "ap": null
-    },
-    {
      "id": "41021",
      "round": 1,
      "date": "2026-10-24",
@@ -51,15 +38,15 @@
      "ap": null
     },
     {
-     "id": "41549",
-     "round": 2,
-     "date": "2026-11-14",
+     "id": "41022",
+     "round": 1,
+     "date": "2026-10-24",
      "time": "09:00",
-     "venue": "Cancha de Fútbol, Seibo",
-     "home": "24607",
-     "away": "24871",
-     "hs": null,
-     "as": null,
+     "venue": "La estación, La Romana",
+     "home": "24014",
+     "away": "24607",
+     "hs": 5,
+     "as": 0,
      "hp": null,
      "ap": null
     },
@@ -73,6 +60,19 @@
      "away": "24608",
      "hs": 7,
      "as": 2,
+     "hp": null,
+     "ap": null
+    },
+    {
+     "id": "41549",
+     "round": 2,
+     "date": "2026-11-14",
+     "time": "09:00",
+     "venue": "Cancha de Fútbol, Seibo",
+     "home": "24607",
+     "away": "24871",
+     "hs": null,
+     "as": null,
      "hp": null,
      "ap": null
     },
@@ -116,32 +116,6 @@
      "ap": null
     },
     {
-     "id": "41028",
-     "round": 3,
-     "date": "2026-11-28",
-     "time": "09:00",
-     "venue": "Ciudad Deportiva Downtown, Punta Cana",
-     "home": "24112",
-     "away": "24607",
-     "hs": null,
-     "as": null,
-     "hp": null,
-     "ap": null
-    },
-    {
-     "id": "41027",
-     "round": 3,
-     "date": "2026-11-28",
-     "time": "09:00",
-     "venue": "La Salle, Higüey",
-     "home": "24607",
-     "away": "24444",
-     "hs": null,
-     "as": null,
-     "hp": null,
-     "ap": null
-    },
-    {
      "id": "41029",
      "round": 3,
      "date": "2026-11-28",
@@ -155,13 +129,39 @@
      "ap": null
     },
     {
-     "id": "41030",
+     "id": "41027",
+     "round": 3,
+     "date": "2026-11-28",
+     "time": "09:00",
+     "venue": "La Salle, Higüey",
+     "home": "24607",
+     "away": "24444",
+     "hs": 0,
+     "as": 1,
+     "hp": null,
+     "ap": null
+    },
+    {
+     "id": "41028",
+     "round": 3,
+     "date": "2026-11-28",
+     "time": "09:00",
+     "venue": "Ciudad Deportiva Downtown, Punta Cana",
+     "home": "24112",
+     "away": "24608",
+     "hs": 9,
+     "as": 1,
+     "hp": null,
+     "ap": null
+    },
+    {
+     "id": "41031",
      "round": 4,
      "date": "2026-12-12",
      "time": "09:00",
-     "venue": "Cancha de Fútbol, Seibo",
-     "home": "25036",
-     "away": "24112",
+     "venue": "La estación, La Romana",
+     "home": "24013",
+     "away": "24607",
      "hs": null,
      "as": null,
      "hp": null,
@@ -181,13 +181,13 @@
      "ap": null
     },
     {
-     "id": "41031",
+     "id": "41030",
      "round": 4,
      "date": "2026-12-12",
      "time": "09:00",
-     "venue": "La estación, La Romana",
-     "home": "24013",
-     "away": "24607",
+     "venue": "Cancha de Fútbol, Seibo",
+     "home": "25036",
+     "away": "24112",
      "hs": null,
      "as": null,
      "hp": null,
@@ -757,8 +757,32 @@
        "pts": 6
       },
       {
-       "team": "24014",
+       "team": "24112",
        "pos": 2,
+       "pj": 2,
+       "g": 2,
+       "e": 0,
+       "p": 0,
+       "gf": 14,
+       "gc": 5,
+       "dg": 9,
+       "pts": 6
+      },
+      {
+       "team": "24444",
+       "pos": 3,
+       "pj": 3,
+       "g": 2,
+       "e": 0,
+       "p": 1,
+       "gf": 12,
+       "gc": 5,
+       "dg": 7,
+       "pts": 6
+      },
+      {
+       "team": "24014",
+       "pos": 4,
        "pj": 3,
        "g": 2,
        "e": 0,
@@ -769,51 +793,27 @@
        "pts": 6
       },
       {
-       "team": "24444",
-       "pos": 3,
-       "pj": 2,
-       "g": 1,
-       "e": 0,
-       "p": 1,
-       "gf": 11,
-       "gc": 5,
-       "dg": 6,
-       "pts": 3
-      },
-      {
        "team": "24608",
-       "pos": 4,
-       "pj": 2,
-       "g": 1,
-       "e": 0,
-       "p": 1,
-       "gf": 9,
-       "gc": 7,
-       "dg": 2,
-       "pts": 3
-      },
-      {
-       "team": "24112",
        "pos": 5,
-       "pj": 1,
+       "pj": 3,
        "g": 1,
        "e": 0,
-       "p": 0,
-       "gf": 5,
-       "gc": 4,
-       "dg": 1,
+       "p": 2,
+       "gf": 10,
+       "gc": 16,
+       "dg": -6,
        "pts": 3
       },
       {
        "team": "24607",
        "pos": 6,
-       "pj": 1,
+       "pj": 2,
        "g": 0,
        "e": 0,
-       "p": 1,
+       "p": 2,
        "gf": 0,
-       "gc": 5,
-       "dg": -5,
+       "gc": 6,
+       "dg": -6,
        "pts": 0
       },
       {
@@ -852,9 +852,16 @@
      "pid": "8e196554dff6"
     },
     {
+     "player": "Alan Mathias Polanco Sheffield",
+     "team": "24112",
+     "goals": 8,
+     "matches": 2,
+     "pid": "2db5d169fb28"
+    },
+    {
      "player": "Isaac Liam Baptiste Payoute",
      "team": "24608",
-     "goals": 6,
+     "goals": 7,
      "matches": 2,
      "pid": "7bc9b8537440"
     },
@@ -869,21 +876,14 @@
      "player": "Mateo Ruiz",
      "team": "24444",
      "goals": 4,
-     "matches": 2,
+     "matches": 3,
      "pid": "ba4b2d555d48"
-    },
-    {
-     "player": "Alan Mathias Polanco Sheffield",
-     "team": "24112",
-     "goals": 4,
-     "matches": 1,
-     "pid": "2db5d169fb28"
     },
     {
      "player": "Gonzalo Lopez",
      "team": "24444",
      "goals": 3,
-     "matches": 2,
+     "matches": 3,
      "pid": "5810b83a7987"
     },
     {
@@ -908,11 +908,11 @@
      "pid": "894718fea812"
     },
     {
-     "player": "Missael Salvador Castillo",
-     "team": "24608",
-     "goals": 1,
+     "player": "Thyago Andrade",
+     "team": "24112",
+     "goals": 2,
      "matches": 2,
-     "pid": "45339e1221ea"
+     "pid": "5fec36feae9c"
     }
    ]
   },
@@ -1576,8 +1576,8 @@
      "venue": "La Salle, Higüey",
      "home": "24577",
      "away": "24445",
-     "hs": null,
-     "as": null,
+     "hs": 1,
+     "as": 1,
      "hp": null,
      "ap": null
     },
@@ -1595,19 +1595,6 @@
      "ap": null
     },
     {
-     "id": "41163",
-     "round": 4,
-     "date": "2026-12-12",
-     "time": "10:00",
-     "venue": "La estación, La Romana",
-     "home": "24178",
-     "away": "24577",
-     "hs": null,
-     "as": null,
-     "hp": null,
-     "ap": null
-    },
-    {
      "id": "41164",
      "round": 4,
      "date": "2026-12-12",
@@ -1615,6 +1602,19 @@
      "venue": "La Estación, La Romana",
      "home": "24278",
      "away": "24015",
+     "hs": null,
+     "as": null,
+     "hp": null,
+     "ap": null
+    },
+    {
+     "id": "41163",
+     "round": 4,
+     "date": "2026-12-12",
+     "time": "10:00",
+     "venue": "La estación, La Romana",
+     "home": "24178",
+     "away": "24577",
      "hs": null,
      "as": null,
      "hp": null,
@@ -1673,19 +1673,6 @@
      "ap": null
     },
     {
-     "id": "41168",
-     "round": 6,
-     "date": "2027-01-23",
-     "time": "09:00",
-     "venue": "La estación, La Romana",
-     "home": "24278",
-     "away": "24445",
-     "hs": null,
-     "as": null,
-     "hp": null,
-     "ap": null
-    },
-    {
      "id": "41170",
      "round": 6,
      "date": "2027-01-23",
@@ -1693,6 +1680,19 @@
      "venue": "Cancha de Fútbol, Seibo",
      "home": "24775",
      "away": "24577",
+     "hs": null,
+     "as": null,
+     "hp": null,
+     "ap": null
+    },
+    {
+     "id": "41168",
+     "round": 6,
+     "date": "2027-01-23",
+     "time": "09:00",
+     "venue": "La estación, La Romana",
+     "home": "24278",
+     "away": "24445",
      "hs": null,
      "as": null,
      "hp": null,
@@ -1712,19 +1712,6 @@
      "ap": null
     },
     {
-     "id": "41173",
-     "round": 7,
-     "date": "2027-01-30",
-     "time": "09:00",
-     "venue": "Los Establos, Cap Cana",
-     "home": "24445",
-     "away": "24775",
-     "hs": null,
-     "as": null,
-     "hp": null,
-     "ap": null
-    },
-    {
      "id": "41171",
      "round": 7,
      "date": "2027-01-30",
@@ -1732,6 +1719,19 @@
      "venue": "La estación, La Romana",
      "home": "24178",
      "away": "24278",
+     "hs": null,
+     "as": null,
+     "hp": null,
+     "ap": null
+    },
+    {
+     "id": "41173",
+     "round": 7,
+     "date": "2027-01-30",
+     "time": "09:00",
+     "venue": "Los Establos, Cap Cana",
+     "home": "24445",
+     "away": "24775",
      "hs": null,
      "as": null,
      "hp": null,
@@ -1751,19 +1751,6 @@
      "ap": null
     },
     {
-     "id": "41176",
-     "round": 8,
-     "date": "2027-02-13",
-     "time": "09:00",
-     "venue": "Los Establos, Cap Cana",
-     "home": "24445",
-     "away": "24114",
-     "hs": null,
-     "as": null,
-     "hp": null,
-     "ap": null
-    },
-    {
      "id": "41174",
      "round": 8,
      "date": "2027-02-13",
@@ -1771,6 +1758,19 @@
      "venue": "Cancha de Fútbol, Seibo",
      "home": "24775",
      "away": "24178",
+     "hs": null,
+     "as": null,
+     "hp": null,
+     "ap": null
+    },
+    {
+     "id": "41176",
+     "round": 8,
+     "date": "2027-02-13",
+     "time": "09:00",
+     "venue": "Los Establos, Cap Cana",
+     "home": "24445",
+     "away": "24114",
      "hs": null,
      "as": null,
      "hp": null,
@@ -1868,19 +1868,6 @@
      "ap": null
     },
     {
-     "id": "41183",
-     "round": 11,
-     "date": "2027-04-10",
-     "time": "09:00",
-     "venue": "La estación, La Romana",
-     "home": "24015",
-     "away": "24278",
-     "hs": null,
-     "as": null,
-     "hp": null,
-     "ap": null
-    },
-    {
      "id": "41185",
      "round": 11,
      "date": "2027-04-10",
@@ -1888,6 +1875,19 @@
      "venue": "La Salle, Higüey",
      "home": "24577",
      "away": "24178",
+     "hs": null,
+     "as": null,
+     "hp": null,
+     "ap": null
+    },
+    {
+     "id": "41183",
+     "round": 11,
+     "date": "2027-04-10",
+     "time": "09:00",
+     "venue": "La estación, La Romana",
+     "home": "24015",
+     "away": "24278",
      "hs": null,
      "as": null,
      "hp": null,
@@ -1946,19 +1946,6 @@
      "ap": null
     },
     {
-     "id": "41189",
-     "round": 13,
-     "date": "2027-05-15",
-     "time": "09:00",
-     "venue": "La estación, La Romana",
-     "home": "24015",
-     "away": "24114",
-     "hs": null,
-     "as": null,
-     "hp": null,
-     "ap": null
-    },
-    {
      "id": "41191",
      "round": 13,
      "date": "2027-05-15",
@@ -1985,6 +1972,19 @@
      "ap": null
     },
     {
+     "id": "41189",
+     "round": 13,
+     "date": "2027-05-15",
+     "time": "09:00",
+     "venue": "La estación, La Romana",
+     "home": "24015",
+     "away": "24114",
+     "hs": null,
+     "as": null,
+     "hp": null,
+     "ap": null
+    },
+    {
      "id": "41192",
      "round": 14,
      "date": "2027-05-29",
@@ -1998,19 +1998,6 @@
      "ap": null
     },
     {
-     "id": "41193",
-     "round": 14,
-     "date": "2027-05-29",
-     "time": "10:00",
-     "venue": "La Salle, Higüey",
-     "home": "24775",
-     "away": "24114",
-     "hs": null,
-     "as": null,
-     "hp": null,
-     "ap": null
-    },
-    {
      "id": "41194",
      "round": 14,
      "date": "2027-05-29",
@@ -2018,6 +2005,19 @@
      "venue": "Cancha de Fútbol, Seibo",
      "home": "24775",
      "away": "24445",
+     "hs": null,
+     "as": null,
+     "hp": null,
+     "ap": null
+    },
+    {
+     "id": "41193",
+     "round": 14,
+     "date": "2027-05-29",
+     "time": "10:00",
+     "venue": "La Salle, Higüey",
+     "home": "24775",
+     "away": "24114",
      "hs": null,
      "as": null,
      "hp": null,
@@ -2077,8 +2077,32 @@
        "pts": 3
       },
       {
-       "team": "24775",
+       "team": "24445",
        "pos": 5,
+       "pj": 3,
+       "g": 0,
+       "e": 1,
+       "p": 2,
+       "gf": 4,
+       "gc": 9,
+       "dg": -5,
+       "pts": 1
+      },
+      {
+       "team": "24577",
+       "pos": 6,
+       "pj": 2,
+       "g": 0,
+       "e": 1,
+       "p": 1,
+       "gf": 1,
+       "gc": 7,
+       "dg": -6,
+       "pts": 1
+      },
+      {
+       "team": "24775",
+       "pos": 7,
        "pj": 2,
        "g": 0,
        "e": 0,
@@ -2086,30 +2110,6 @@
        "gf": 1,
        "gc": 5,
        "dg": -4,
-       "pts": 0
-      },
-      {
-       "team": "24445",
-       "pos": 6,
-       "pj": 2,
-       "g": 0,
-       "e": 0,
-       "p": 2,
-       "gf": 3,
-       "gc": 8,
-       "dg": -5,
-       "pts": 0
-      },
-      {
-       "team": "24577",
-       "pos": 7,
-       "pj": 1,
-       "g": 0,
-       "e": 0,
-       "p": 1,
-       "gf": 0,
-       "gc": 6,
-       "dg": -6,
        "pts": 0
       }
      ]
@@ -2152,18 +2152,18 @@
      "pid": "8808150cfd03"
     },
     {
+     "player": "Salvatore Benincasa Pazmiño",
+     "team": "24445",
+     "goals": 2,
+     "matches": 2,
+     "pid": "f79c1f149976"
+    },
+    {
      "player": "Reimy Alexander Juan Valdez",
      "team": "24015",
      "goals": 2,
      "matches": 3,
      "pid": "b110a7afff4c"
-    },
-    {
-     "player": "Salvatore Benincasa Pazmiño",
-     "team": "24445",
-     "goals": 2,
-     "matches": 1,
-     "pid": "f79c1f149976"
     },
     {
      "player": "Roman Valerio Villar",
@@ -2296,8 +2296,8 @@
      "venue": "La estación, La Romana",
      "home": "24017",
      "away": "24179",
-     "hs": null,
-     "as": null,
+     "hs": 1,
+     "as": 0,
      "hp": null,
      "ap": null
     },
@@ -2445,19 +2445,6 @@
      "ap": null
     },
     {
-     "id": "41276",
-     "round": 6,
-     "date": "2027-01-23",
-     "time": "10:10",
-     "venue": "La estación, La Romana",
-     "home": "25432",
-     "away": "24446",
-     "hs": null,
-     "as": null,
-     "hp": null,
-     "ap": null
-    },
-    {
      "id": "41278",
      "round": 6,
      "date": "2027-01-23",
@@ -2465,6 +2452,19 @@
      "venue": "Cancha de Fútbol, Seibo",
      "home": "24778",
      "away": "24576",
+     "hs": null,
+     "as": null,
+     "hp": null,
+     "ap": null
+    },
+    {
+     "id": "41276",
+     "round": 6,
+     "date": "2027-01-23",
+     "time": "10:10",
+     "venue": "La estación, La Romana",
+     "home": "25432",
+     "away": "24446",
      "hs": null,
      "as": null,
      "hp": null,
@@ -2484,19 +2484,6 @@
      "ap": null
     },
     {
-     "id": "41282",
-     "round": 7,
-     "date": "2027-01-30",
-     "time": "10:10",
-     "venue": "Los Establos, Cap Cana",
-     "home": "24446",
-     "away": "24778",
-     "hs": null,
-     "as": null,
-     "hp": null,
-     "ap": null
-    },
-    {
      "id": "41281",
      "round": 7,
      "date": "2027-01-30",
@@ -2504,6 +2491,19 @@
      "venue": "La estación, La Romana",
      "home": "24179",
      "away": "25432",
+     "hs": null,
+     "as": null,
+     "hp": null,
+     "ap": null
+    },
+    {
+     "id": "41282",
+     "round": 7,
+     "date": "2027-01-30",
+     "time": "10:10",
+     "venue": "Los Establos, Cap Cana",
+     "home": "24446",
+     "away": "24778",
      "hs": null,
      "as": null,
      "hp": null,
@@ -2905,8 +2905,20 @@
      "name": "Regular",
      "rows": [
       {
-       "team": "25135",
+       "team": "24017",
        "pos": 1,
+       "pj": 3,
+       "g": 2,
+       "e": 1,
+       "p": 0,
+       "gf": 4,
+       "gc": 1,
+       "dg": 3,
+       "pts": 7
+      },
+      {
+       "team": "25135",
+       "pos": 2,
        "pj": 2,
        "g": 2,
        "e": 0,
@@ -2915,18 +2927,6 @@
        "gc": 1,
        "dg": 9,
        "pts": 6
-      },
-      {
-       "team": "24017",
-       "pos": 2,
-       "pj": 2,
-       "g": 1,
-       "e": 1,
-       "p": 0,
-       "gf": 3,
-       "gc": 1,
-       "dg": 2,
-       "pts": 4
       },
       {
        "team": "24446",
@@ -2967,13 +2967,13 @@
       {
        "team": "24179",
        "pos": 6,
-       "pj": 2,
+       "pj": 3,
        "g": 1,
        "e": 0,
-       "p": 1,
+       "p": 2,
        "gf": 1,
-       "gc": 2,
-       "dg": -1,
+       "gc": 3,
+       "dg": -2,
        "pts": 3
       },
       {
@@ -3026,6 +3026,13 @@
      "pid": "239b736dbfd5"
     },
     {
+     "player": "Sava Miguel Abreu Miric",
+     "team": "24179",
+     "goals": 1,
+     "matches": 3,
+     "pid": "076651a49287"
+    },
+    {
      "player": "Agustin \"Agus\" Mari",
      "team": "24446",
      "goals": 1,
@@ -3033,11 +3040,25 @@
      "pid": "3f0c15ca6611"
     },
     {
-     "player": "Sava Miguel Abreu Miric",
-     "team": "24179",
+     "player": "Otoniel Herrera Ruiz",
+     "team": "24017",
      "goals": 1,
-     "matches": 2,
-     "pid": "076651a49287"
+     "matches": 3,
+     "pid": "ed4659679396"
+    },
+    {
+     "player": "Riccardo Cavicchioli",
+     "team": "24017",
+     "goals": 1,
+     "matches": 3,
+     "pid": "179180e3bac7"
+    },
+    {
+     "player": "Oscar Román Valerio Villar",
+     "team": "24017",
+     "goals": 1,
+     "matches": 3,
+     "pid": "4ddff593781a"
     },
     {
      "player": "Alexander \"Alex\" Ramirez",
@@ -3052,27 +3073,6 @@
      "goals": 1,
      "matches": 2,
      "pid": "d17443e2959a"
-    },
-    {
-     "player": "Alexael Gil Jimenez",
-     "team": "24778",
-     "goals": 1,
-     "matches": 2,
-     "pid": "4fa29dfd3e56"
-    },
-    {
-     "player": "Otoniel Herrera Ruiz",
-     "team": "24017",
-     "goals": 1,
-     "matches": 2,
-     "pid": "ed4659679396"
-    },
-    {
-     "player": "Ethan Santos Adames",
-     "team": "25135",
-     "goals": 1,
-     "matches": 2,
-     "pid": "cf06696b25db"
     }
    ]
   },
@@ -3865,8 +3865,8 @@
      "venue": "La estación, La Romana",
      "home": "24021",
      "away": "24022",
-     "hs": null,
-     "as": null,
+     "hs": 2,
+     "as": 0,
      "hp": null,
      "ap": null
     },
@@ -4071,7 +4071,7 @@
      "name": "Regular",
      "rows": [
       {
-       "team": "24117",
+       "team": "24021",
        "pos": 1,
        "pj": 2,
        "g": 2,
@@ -4083,16 +4083,16 @@
        "pts": 6
       },
       {
-       "team": "24021",
+       "team": "24117",
        "pos": 2,
-       "pj": 1,
-       "g": 1,
+       "pj": 2,
+       "g": 2,
        "e": 0,
        "p": 0,
-       "gf": 3,
+       "gf": 5,
        "gc": 1,
-       "dg": 2,
-       "pts": 3
+       "dg": 4,
+       "pts": 6
       },
       {
        "team": "24779",
@@ -4109,13 +4109,13 @@
       {
        "team": "24022",
        "pos": 4,
-       "pj": 2,
+       "pj": 3,
        "g": 0,
        "e": 1,
-       "p": 1,
+       "p": 2,
        "gf": 0,
-       "gc": 2,
-       "dg": -2,
+       "gc": 4,
+       "dg": -4,
        "pts": 1
       },
       {
@@ -4135,6 +4135,13 @@
    ],
    "leaders": [
     {
+     "player": "David Ortiz Mejia",
+     "team": "24021",
+     "goals": 3,
+     "matches": 2,
+     "pid": "906f5310679d"
+    },
+    {
      "player": "Nolido Castro",
      "team": "24117",
      "goals": 2,
@@ -4142,11 +4149,11 @@
      "pid": "d226495098f3"
     },
     {
-     "player": "David Ortiz Mejia",
+     "player": "Brayan Flores",
      "team": "24021",
      "goals": 2,
-     "matches": 1,
-     "pid": "906f5310679d"
+     "matches": 2,
+     "pid": "c3aa630526e2"
     },
     {
      "player": "Carlos Martinez",
@@ -4177,32 +4184,25 @@
      "pid": "47f3382df9c6"
     },
     {
-     "player": "Brayan Flores",
-     "team": "24021",
-     "goals": 1,
-     "matches": 1,
-     "pid": "c3aa630526e2"
-    },
-    {
      "player": "Harrison. Saintil",
      "team": "24022",
      "goals": 0,
-     "matches": 2,
+     "matches": 3,
      "pid": "8ee48f4d9478"
-    },
-    {
-     "player": "Octavio Javier Gutiérrez Herrera",
-     "team": "24022",
-     "goals": 0,
-     "matches": 2,
-     "pid": "fbf913194dae"
     },
     {
      "player": "Amiel Jonathan Castillo Ciprian",
      "team": "24022",
      "goals": 0,
-     "matches": 2,
+     "matches": 3,
      "pid": "be022e8263b7"
+    },
+    {
+     "player": "Hector Jose Herrera Duran",
+     "team": "24022",
+     "goals": 0,
+     "matches": 3,
+     "pid": "0e879673fbf2"
     }
    ]
   },
@@ -7112,22 +7112,6 @@
    "ini": "EFA",
    "logo": "logos/dribbli/equipo-24444.png"
   },
-  "24014": {
-   "name": "Academia Real Romana Azul",
-   "club": "Academia Real Romana",
-   "raw": "U8 Azul 2026/2027 Academia Real Romana",
-   "ini": "ARR",
-   "logo": "logos/dribbli/equipo-24014.jpg",
-   "clubId": "1966"
-  },
-  "24607": {
-   "name": "Spado Soccer Academy Rojo",
-   "club": "Spado Soccer Academy",
-   "raw": "Spado Soccer Academy Rojo",
-   "ini": "SSA",
-   "logo": "logos/dribbli/equipo-24607.png",
-   "clubId": "1964"
-  },
   "24013": {
    "name": "Academia Real Romana Rojo",
    "club": "Academia Real Romana",
@@ -7144,13 +7128,21 @@
    "logo": "logos/dribbli/equipo-25036.jpg",
    "clubId": "1958"
   },
-  "24871": {
-   "name": "Richard FC",
-   "club": "Richard FC",
-   "raw": "Richard Fc U8 Premier 2026/27",
-   "ini": "RF",
-   "logo": "logos/dribbli/equipo-24871.jpg",
-   "clubId": "4001"
+  "24014": {
+   "name": "Academia Real Romana Azul",
+   "club": "Academia Real Romana",
+   "raw": "U8 Azul 2026/2027 Academia Real Romana",
+   "ini": "ARR",
+   "logo": "logos/dribbli/equipo-24014.jpg",
+   "clubId": "1966"
+  },
+  "24607": {
+   "name": "Spado Soccer Academy Rojo",
+   "club": "Spado Soccer Academy",
+   "raw": "Spado Soccer Academy Rojo",
+   "ini": "SSA",
+   "logo": "logos/dribbli/equipo-24607.png",
+   "clubId": "1964"
   },
   "24608": {
    "name": "Spado Soccer Academy Blanco",
@@ -7159,6 +7151,14 @@
    "ini": "SSA",
    "logo": "logos/dribbli/equipo-24608.png",
    "clubId": "1964"
+  },
+  "24871": {
+   "name": "Richard FC",
+   "club": "Richard FC",
+   "raw": "Richard Fc U8 Premier 2026/27",
+   "ini": "RF",
+   "logo": "logos/dribbli/equipo-24871.jpg",
+   "clubId": "4001"
   },
   "24029": {
    "name": "Academia Real Romana Rojo",
