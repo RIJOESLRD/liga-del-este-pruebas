@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" role="img" aria-label="R-Frames">
+  <rect width="360" height="80" fill="#0b0c0b"/>
+  <g fill="none" stroke="#c6ff2e" stroke-width="5" stroke-linecap="square">
+    <path d="M10 26V10h16M54 10h16v16M70 54v16H54M26 70H10V54"/>
+  </g>
+  <path d="M30 60V21h12a10 10 0 0 1 0 20H30M41 41l11 19" fill="none" stroke="#f4f6f3" stroke-width="7" stroke-linejoin="miter" stroke-linecap="square"/>
+  <text x="90" y="56" font-family="Anton, Impact, 'Arial Narrow Bold', sans-serif" font-size="44" letter-spacing="2" fill="#f4f6f3">R<tspan fill="#c6ff2e">-</tspan>FRAMES</text>
+</svg>

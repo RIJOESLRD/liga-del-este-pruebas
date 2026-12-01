@@ -174,13 +174,19 @@ export const POPUP = {
   enabled: true,
   delaySeconds: 9,      // segundos antes de aparecer
   everyDays: 3,         // no vuelve a salir a la misma persona antes de estos días
+  // Promo de patrocinador. Si lleva "title" e "image", sale como tarjeta de promoción grande.
+  // Para volver a la tarjeta simple (logo + texto), borra title, image, points y price.
   sponsor: {
     active: true,
-    name: 'Rijo Forchue',
-    logo: 'logos/patrocinadores/rijo-forchue.png',
-    text: 'Rijo Forchue apoya el fútbol formativo del este. Conoce su trabajo.',
-    button: 'Ver en Instagram',
-    url: 'https://www.instagram.com/rijoforchuestudio/',
+    name: 'R-Frames',
+    logo: 'logos/patrocinadores/r-frames.svg',
+    image: 'logos/patrocinadores/r-frames-promo.jpg',
+    title: 'El catálogo de fotos de tu jugador',
+    text: 'Fotos profesionales de tu jugador en los partidos de la Liga del Este, para mostrarlas a entrenadores y academias y usarlas en sus redes.',
+    points: ['Fotos editadas en alta resolución', 'Entrega digital privada', 'Paquetes de 3, 6 o 10 fotos'],
+    price: 'Desde RD$350 · precio exclusivo Liga del Este',
+    button: 'Ver paquetes',
+    url: 'https://rijoeslrd.github.io/r-frames/#paquetes',
     desde: '',
     hasta: ''
   },

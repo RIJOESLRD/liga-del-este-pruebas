@@ -28,8 +28,26 @@ function recentlySeen() {
 }
 function markSeen() { try { localStorage.setItem(KEY, String(Date.now())); } catch (e) { /* sin almacenamiento */ } }
 
+function promoHTML(s) {
+  return {
+    kind: 'promo',
+    html: `<div class="popup__media">
+        <img src="${esc(s.image)}" alt="Jugador de la Liga del Este fotografiado por ${esc(s.name)}">
+        <span class="popup__badge"><img src="${esc(s.logo)}" alt="${esc(s.name)}"></span>
+      </div>
+      <span class="popup__kicker">PATROCINADOR OFICIAL · ${esc(s.name.toUpperCase())}</span>
+      <p class="popup__title">${esc(s.title)}</p>
+      <p class="popup__text">${esc(s.text)}</p>
+      ${(s.points || []).length ? `<ul class="popup__points">${s.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
+      ${s.price ? `<p class="popup__price">${esc(s.price)}</p>` : ''}
+      <a class="btn btn--plain popup__cta popup__cta--promo" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.button)}</a>
+      <button type="button" class="popup__link" data-form="patrocinio">¿Quieres anunciarte aquí? Hazte patrocinador</button>`
+  };
+}
+
 function cardHTML(leagueLogo) {
   const s = POPUP.sponsor;
+  if (sponsorIsActive(s) && s.title && s.image) return promoHTML(s);
   if (sponsorIsActive(s)) {
     return {
       kind: 'patrocinador',
@@ -60,7 +78,7 @@ function show(leagueLogo) {
   if (document.querySelector('dialog[open]')) { setTimeout(() => show(leagueLogo), 4000); return; }
   const card = cardHTML(leagueLogo);
   if (!card) return;
-  document.body.insertAdjacentHTML('beforeend', `<aside class="popup popup--${card.kind}" role="dialog" aria-label="${card.kind === 'patrocinador' ? 'Patrocinador oficial' : 'Instagram de la liga'}">
+  document.body.insertAdjacentHTML('beforeend', `<aside class="popup popup--${card.kind}" role="dialog" aria-label="${card.kind === 'instagram' ? 'Instagram de la liga' : 'Patrocinador oficial'}">
     <button type="button" class="popup__close" aria-label="Cerrar">${ICON_X}</button>
     ${card.html}
   </aside>`);
@@ -75,7 +93,9 @@ function show(leagueLogo) {
 }
 
 export function initPopup(leagueLogo) {
-  if (!POPUP.enabled || recentlySeen()) return;
+  // Con ?popup en la dirección sale siempre (para revisarlo).
+  const force = /[?&]popup\b/.test(location.search);
+  if (!POPUP.enabled || (!force && recentlySeen())) return;
   if (/privacidad/.test(location.pathname)) return;
   let done = false;
   const go = () => { if (done) return; done = true; window.removeEventListener('scroll', onScroll); show(leagueLogo); };

@@ -1208,6 +1208,27 @@ mark.todo { background: #FFF1B8; color: #5C4400; border-radius: 4px; padding: 0 
 @media (max-width: 560px) {
   .popup { left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); bottom: max(12px, env(safe-area-inset-bottom, 0px)); width: auto; }
 }
+/* Promo de patrocinador con foto (R-Frames) */
+.popup--promo { background: #0B0C0B; color: #F4F6F3; padding-top: 0; overflow: hidden; border-top: 0; }
+.popup--promo .popup__close { background: rgba(11, 12, 11, .7); color: #F4F6F3; z-index: 2; }
+.popup__media { position: relative; margin: 0 -22px 4px; height: 168px; }
+.popup__media > img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 35%; display: block; }
+.popup__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,12,11,0) 45%, #0B0C0B 100%); }
+.popup__badge { position: absolute; left: 18px; bottom: 10px; z-index: 1; display: block; height: 34px; }
+.popup__badge img { height: 100%; width: auto; display: block; border-radius: 6px; }
+.popup--promo .popup__kicker { color: #C6FF2E; padding-right: 0; }
+.popup--promo .popup__title { font-size: 28px; }
+.popup--promo .popup__text { color: #B9C2BB; font-size: 14.5px; }
+.popup__points { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 14px; }
+.popup__points li { position: relative; padding-left: 22px; }
+.popup__points li::before { content: ""; position: absolute; left: 2px; top: .42em; width: 11px; height: 6px; border-left: 2px solid #C6FF2E; border-bottom: 2px solid #C6FF2E; transform: rotate(-45deg); }
+.popup__price { margin: 2px 0 0; font-weight: 700; font-size: 14px; color: #F4F6F3; }
+.popup__cta--promo { background: #C6FF2E; color: #0B0C0B; border-color: #C6FF2E; font-weight: 800; }
+.popup__cta--promo:hover { background: #D8FF6A; }
+.popup--promo .popup__link { color: #9BA59D; }
+.popup--promo .popup__link:hover { color: #F4F6F3; }
+.popup--promo .popup__close:focus-visible, .popup--promo .popup__link:focus-visible, .popup__cta--promo:focus-visible { outline-color: #C6FF2E; }
+@media (max-width: 560px) { .popup__media { height: 140px; } .popup--promo .popup__text { display: none; } }
 @media (prefers-reduced-motion: reduce) { .popup { transition: none; } }
 
 /* =========================================================
