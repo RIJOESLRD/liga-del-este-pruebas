@@ -84,8 +84,8 @@ const EN = {
   cdForm: 'Fill out the form', cdTel: 'WhatsApp and phone:', cdMail: 'Email:',
   gaK: 'GALLERY AND TESTIMONIALS',
   gaT: 'The <span class="accent-blue">stars</span>',
-  te1: '“[Testimonial from a parent: to be completed]”', te1a: '— Parent of a U12 player',
-  te2: '“[Testimonial from a coach: to be completed]”', te2a: '— Academy coach',
+  te1: '“When I see my son on the pitch I feel something I can’t describe, because I see him growing physically and emotionally.”', te1a: '— Mother of a league player',
+  te2: '“Here we don’t just teach them to play football: they learn to win with humility, lose with respect and never give up. They carry that for life.”', te2a: '— Coach at one of the league’s academies',
   ciT: 'Together we develop players and <span class="accent-red">better people</span>.',
   ciB: 'I want to help'
 };
