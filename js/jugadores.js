@@ -43,12 +43,15 @@ function rol(j, t) {
 const catTxt = (t) => `${t[1]} ${t[2]}`.replace('Primera División Open', 'Primera División');
 const principal = (j) => titularDe(actual(j)) || j.t[0];
 const refuerzos = (j) => actual(j).filter((t) => t !== principal(j));
+// Academias anteriores: las de temporadas pasadas que no son su academia actual.
+const academiasAntes = (j) => [...new Set([...j.t].sort((a, b) => b[0] - a[0]).filter((t) => t[3] !== j.a).map((t) => t[3]))];
+const cambio = (j) => academiasAntes(j).length > 0;
 
 /* ---------- Buscador ---------- */
 
 function buscador() {
   const lista = $('#jg-lista');
-  const q = $('#jg-q'), fDiv = $('#jg-div'), fCat = $('#jg-cat'), fAca = $('#jg-aca'), cuenta = $('#jg-cuenta'), mas = $('#jg-mas');
+  const q = $('#jg-q'), fDiv = $('#jg-div'), fCat = $('#jg-cat'), fAca = $('#jg-aca'), fCambio = $('#jg-cambio'), cuenta = $('#jg-cuenta'), mas = $('#jg-mas');
   if (!JUG.length) { lista.innerHTML = '<p class="jg-vacio">Todavía no hay jugadores cargados.</p>'; return; }
   const conHistorial = JUG.filter((j) => temporadas(j) > 1).length;
   $('#jg-hero-stats').innerHTML = `<div><b>${fmt(JUG.length)}</b><span>Jugadores activos esta temporada</span></div>
@@ -69,19 +72,21 @@ function buscador() {
     const res = JUG.filter((j) => (!texto || sinAcentos(`${j.n} ${j.a}`).includes(texto))
       && (!fDiv.value || actual(j).some((t) => t[1] === fDiv.value))
       && (!fCat.value || actual(j).some((t) => t[2] === fCat.value))
-      && (!fAca.value || j.a === fAca.value));
+      && (!fAca.value || j.a === fAca.value)
+      && (!fCambio.checked || cambio(j)));
     cuenta.textContent = `${fmt(res.length)} ${res.length === 1 ? 'jugador' : 'jugadores'}`;
     lista.innerHTML = res.slice(0, limite).map((j) => {
       const tot = totales(j), nt = temporadas(j);
       return `<a class="jg-card" href="jugador.html?id=${esc(j.id)}">
         <span class="jg-av">${esc(iniciales(j.n))}</span>
-        <span class="jg-card__txt"><b>${esc(j.n)}</b><span>${esc(j.a)}</span><span class="jg-chips"><span class="jg-chip">${esc(catTxt(principal(j)))}</span>${refuerzos(j).map((t) => `<span class="jg-chip jg-chip--ref" title="Refuerzo">Refuerzo ${esc(t[2] === 'Open' ? 'Primera' : t[2])}</span>`).join('')}</span></span>
+        <span class="jg-card__txt"><b>${esc(j.n)}</b><span>${esc(j.a)}</span>${cambio(j) ? `<span class="jg-antes">Antes en ${esc(academiasAntes(j).join(', '))}</span>` : ''}<span class="jg-chips"><span class="jg-chip">${esc(catTxt(principal(j)))}</span>${refuerzos(j).map((t) => `<span class="jg-chip jg-chip--ref" title="Refuerzo">Refuerzo ${esc(t[2] === 'Open' ? 'Primera' : t[2])}</span>`).join('')}</span></span>
         <span class="jg-card__num"><b>${tot.g}</b><small>${tot.g === 1 ? 'gol' : 'goles'}</small><em>${nt} ${nt === 1 ? 'temporada' : 'temporadas'}</em></span>
       </a>`;
     }).join('') || '<p class="jg-vacio">No encontramos jugadores con esa búsqueda.</p>';
     mas.hidden = res.length <= limite;
   };
-  [q, fDiv, fCat, fAca].forEach((el) => el.addEventListener('input', () => { limite = 48; pinta(); }));
+  $('#jg-cambio-n').textContent = `(${fmt(JUG.filter(cambio).length)})`;
+  [q, fDiv, fCat, fAca, fCambio].forEach((el) => el.addEventListener('input', () => { limite = 48; pinta(); }));
   mas.addEventListener('click', () => { limite += 48; pinta(); });
   pinta();
 }

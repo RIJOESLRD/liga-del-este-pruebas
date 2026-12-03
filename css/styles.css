@@ -1571,3 +1571,13 @@ mark.todo { background: #FFF1B8; color: #5C4400; border-radius: 4px; padding: 0 
   .jg-t tr.jg-t__ref { background: #FFFBF0; border-color: #F4D58A; }
   .jg-t tr.jg-t__ref td { background: none; }
 }
+
+/* Filtro "Cambiaron de academia" */
+.jg-filtros2 { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 16px; margin: 14px 0 12px; }
+.jg-filtros2 .jg-cuenta { margin: 0; }
+.jg-toggle { display: inline-flex; align-items: center; gap: 10px; background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: 9px 16px 9px 12px; font-weight: 700; font-size: 14px; color: var(--navy); cursor: pointer; user-select: none; }
+.jg-toggle input { width: 18px; height: 18px; accent-color: var(--red); margin: 0; }
+.jg-toggle small { color: var(--muted); font-weight: 600; }
+.jg-toggle:has(input:checked) { border-color: var(--red); background: #FDE7EA; }
+.jg-card__txt > span.jg-antes { color: #7A2A55; font-weight: 600; }
+.jg-card__txt > span.jg-antes::before { content: "↪ "; }
