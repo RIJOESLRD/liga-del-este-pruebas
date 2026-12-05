@@ -36,11 +36,12 @@ jobs:
       - name: Leer Dribbli (solo lunes, martes o a mano)
         if: github.event_name != 'push'
         env:
-          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_ACTUALIZADOR_CORREO: ${{ secrets.FIREBASE_ACTUALIZADOR_CORREO }}
+          FIREBASE_ACTUALIZADOR_CLAVE: ${{ secrets.FIREBASE_ACTUALIZADOR_CLAVE }}
         run: |
           python3 scripts/sync_dribbli.py || echo "No se pudo leer Dribbli; se publica con los datos anteriores."
           # Los jugadores no se publican en la web: se suben a Firebase (solo los ven usuarios con cuenta).
-          pip install --quiet google-auth requests && python3 scripts/subir_jugadores.py || echo "No se pudieron subir los jugadores a Firebase."
+          python3 scripts/subir_jugadores.py || echo "No se pudieron subir los jugadores a Firebase."
           git add data/dribbli.json data/incidencias.json data/historial-jugadores.json logos/dribbli
           if git diff --cached --quiet; then
             echo "Sin cambios en Dribbli."
