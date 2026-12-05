@@ -1,6 +1,6 @@
 {
  "source": "Dribbli",
- "updatedAt": "2026-12-05T18:27:04+00:00",
+ "updatedAt": "2026-12-05T18:32:43+00:00",
  "categories": {
   "3754": {
    "division": "premier",
@@ -5845,8 +5845,8 @@
      "venue": "La Estacion, La Romana",
      "home": "24081",
      "away": "24641",
-     "hs": null,
-     "as": null,
+     "hs": 0,
+     "as": 0,
      "hp": null,
      "ap": null
     },
@@ -6014,14 +6014,14 @@
       {
        "team": "24081",
        "pos": 1,
-       "pj": 3,
-       "g": 3,
+       "pj": 4,
+       "g": 4,
        "e": 0,
        "p": 0,
        "gf": 11,
        "gc": 1,
        "dg": 10,
-       "pts": 9
+       "pts": 12
       },
       {
        "team": "24475",
@@ -6074,10 +6074,10 @@
       {
        "team": "24641",
        "pos": 6,
-       "pj": 4,
+       "pj": 5,
        "g": 0,
        "e": 0,
-       "p": 4,
+       "p": 5,
        "gf": 0,
        "gc": 12,
        "dg": -12,
