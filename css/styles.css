@@ -1606,3 +1606,8 @@ mark.todo { background: #FFF1B8; color: #5C4400; border-radius: 4px; padding: 0 
 .jg-usuario b { color: var(--navy); }
 .jg-usuario button { background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font: 700 13px var(--font-body); color: var(--navy); cursor: pointer; }
 .jg-usuario[hidden], #jg-contenido[hidden], #jg-acceso[hidden] { display: none; }
+
+/* En qué invierte la liga: 4 columnas y cierre sin monto */
+@media (min-width: 1100px) { .dn-costs--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.dn-invest__cierre { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .14); border-radius: 22px; padding: 22px 28px; }
+.dn-invest__cierre p { margin: 0; color: var(--white); font-size: 19px; font-weight: 600; line-height: 1.45; max-width: 760px; }
