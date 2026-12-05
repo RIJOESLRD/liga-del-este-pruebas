@@ -282,3 +282,14 @@ export const VENUES = [
   { name: 'Cancha Banreserva', place: 'Santo Domingo' },
   { name: 'UAS', place: 'Santo Domingo' }
 ];
+
+// Firebase (cuentas de usuario para ver la página de Jugadores). Estos datos son públicos por diseño:
+// la seguridad está en las reglas de Firestore (solo usuarios con sesión pueden leer los jugadores).
+export const FIREBASE = {
+  apiKey: 'AIzaSyAZpE1uI27i79txpyMv10vT5c0zZUc7PNA',
+  authDomain: 'liga-del-este.firebaseapp.com',
+  projectId: 'liga-del-este',
+  storageBucket: 'liga-del-este.firebasestorage.app',
+  messagingSenderId: '902940757821',
+  appId: '1:902940757821:web:625f1c7b63200929813f54'
+};

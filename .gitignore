@@ -7,3 +7,6 @@ __pycache__/
 # Web armada para publicar (la genera scripts/build_site.py)
 _site/
 *.mp4
+
+# Jugadores: se suben a Firebase, no se publican en el repositorio
+data/jugadores.json

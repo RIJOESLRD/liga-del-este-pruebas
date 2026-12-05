@@ -202,6 +202,11 @@ def main():
     for d in PUBLIC_DIRS:
         if os.path.isdir(os.path.join(ROOT, d)):
             shutil.copytree(os.path.join(ROOT, d), os.path.join(OUT, d))
+    # Los jugadores NO se publican: se leen desde Firebase solo con cuenta (ver scripts/subir_jugadores.py).
+    for privado in ('jugadores.json', 'historial-jugadores.json'):
+        ruta = os.path.join(OUT, 'data', privado)
+        if os.path.exists(ruta):
+            os.remove(ruta)
 
     indice = [{
         'slug': n['slug'], 'url': f'noticia-{n["slug"]}.html', 'titulo': n['titulo'], 'fecha': n['fecha'],

@@ -1,22 +1,18 @@
 // Páginas "Jugadores" (buscador) y "Perfil del jugador".
-// Datos: data/jugadores.json (lo arma scripts/jugadores.py con la actualización de Dribbli).
+// Datos: Firestore (los sube la actualización semanal); solo se ven con una cuenta (js/acceso.js).
 // Solo jugadores de la temporada actual, con nombre e iniciales de los apellidos.
 
 import { loadLeague } from './league.js';
 import { CONTACT } from './data.js';
+import { exigirSesion, leerJugadores } from './acceso.js';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s) => document.querySelector(s);
 const sinAcentos = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const fmt = (n) => Number(n).toLocaleString('es-DO');
 
-const [L, datos] = await Promise.all([
-  loadLeague(),
-  fetch('data/jugadores.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null)
-]);
-const JUG = (datos && datos.jugadores) || [];
-const TEMP = (datos && datos.temporadas) || [];
-const ACTUAL = datos ? datos.actual : 0;
+const L = await loadLeague();
+let JUG = [], TEMP = [], ACTUAL = 0;
 
 const logoDe = (j) => (L.teams[j.eq] || {}).logo || '';
 const crest = (j, cls = '') => {
@@ -151,5 +147,15 @@ function perfil() {
       ¿Eres padre, madre o tutor y quieres ocultar este perfil? <a href="${wa}" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>.</p>`;
 }
 
-if ($('#jg-lista')) buscador();
-if ($('#jg-perfil')) perfil();
+exigirSesion(async () => {
+  let datos = null;
+  try { datos = await leerJugadores(); } catch (e) { console.error(e); }
+  if (!datos) {
+    const box = $('#jg-lista') || $('#jg-perfil');
+    if (box) box.innerHTML = '<p class="jg-vacio">Los datos de los jugadores todavía no están cargados o no se pudieron leer. Inténtalo más tarde.</p>';
+    return;
+  }
+  JUG = datos.jugadores || []; TEMP = datos.temporadas || []; ACTUAL = datos.actual || 0;
+  if ($('#jg-lista')) buscador();
+  if ($('#jg-perfil')) perfil();
+});
